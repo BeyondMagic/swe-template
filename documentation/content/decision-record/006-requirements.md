@@ -20,14 +20,37 @@ icon: lucide/list-checks
 
 ### Functional Requirements
 
-- <span class="md-typeset-planned">**FR-01:** The system MUST ...</span>
-- <span class="md-typeset-planned">**FR-02:** The system SHOULD ...</span>
+<span class="md-typeset-planned">Group requirements into numbered categories in dependency order. Write each requirement as a short sentence with one infinitive verb and a direct object:</span>
+
+| ID  | Requirement                                                                     | Status                                                                 |
+| :-- | :------------------------------------------------------------------------------ | :--------------------------------------------------------------------- |
+| 1.1 | <span class="md-typeset-planned">Parse the project manifest file.</span>        | <span class="label requirement done">Done</span>                       |
+| 1.2 | <span class="md-typeset-planned">Validate configuration input values.</span>    | <span class="label requirement in-development">In Development</span>   |
+| 1.3 | <span class="md-typeset-planned">Emit structured diagnostics on failure.</span> | <span class="label requirement pending">Pending</span>                 |
 
 ### Non-Functional Requirements
 
 - <span class="md-typeset-planned">**NFR-01 (Performance):** Target throughput, startup time, or memory budget.</span>
 - <span class="md-typeset-planned">**NFR-02 (Security & Privacy):** Data handling, authentication, or sandboxing constraints.</span>
 - <span class="md-typeset-planned">**NFR-03 (Portability):** Supported operating systems, architectures, and runtime versions.</span>
+
+## Implementation Roadmap
+
+<span class="md-typeset-planned">Order development phases against functional requirement category dependencies:</span>
+
+| Phase   | Milestone                                                                               | Dependencies | Status                                                                 |
+| :------ | :-------------------------------------------------------------------------------------- | :----------- | :--------------------------------------------------------------------- |
+| Phase 1 | <span class="md-typeset-planned">Scaffold core parser and schema validation.</span>     | None         | <span class="label requirement done">Done</span>                       |
+| Phase 2 | <span class="md-typeset-planned">Implement primary execution workflow.</span>           | Phase 1      | <span class="label requirement in-development">In Development</span>   |
+| Phase 3 | <span class="md-typeset-planned">Verify end-to-end integration and documentation.</span> | Phase 2      | <span class="label requirement pending">Pending</span>                 |
+
+## Legend
+
+Three status labels track progress across every functional requirement and implementation phase:
+
+- <span class="label requirement pending">Pending</span>: planned requirement or phase whose work has not started yet;
+- <span class="label requirement in-development">In Development</span>: requirement or phase under active implementation or testing;
+- <span class="label requirement done">Done</span>: finished requirement or phase verified against automated checks.
 
 ## Alternatives
 
