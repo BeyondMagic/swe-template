@@ -27,8 +27,8 @@
 	--ink-2: #334155;
 	--ink-3: #64748B;
 	--rule: #E4E8EF;
-	--grid: #F1F4F9;
-	--hatch: rgba(15, 23, 42, 0.06);
+	--grid: rgb(0 0 0 / 1.5%);
+	--hatch: rgba(15 23 42 / 6%);
 
 	/* Spectrum. */
 	--c1: #4DB8FF;
