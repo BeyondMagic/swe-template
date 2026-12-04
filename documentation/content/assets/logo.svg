@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12" height="12" viewBox="0 0 12 12">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="1.237" y1="1.238" x2="10.762" y2="10.762" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4db8ff"/>
+      <stop offset="0.1088" stop-color="#5ca2ff" data-vc-midpoint="0.87"/>
+      <stop offset="0.125" stop-color="#6b8bff"/>
+      <stop offset="0.2338" stop-color="#8873ff" data-vc-midpoint="0.87"/>
+      <stop offset="0.25" stop-color="#a55bff"/>
+      <stop offset="0.3555" stop-color="#c75bff" data-vc-midpoint="0.8439"/>
+      <stop offset="0.375" stop-color="#e85bff"/>
+      <stop offset="0.4837" stop-color="#f45be2" data-vc-midpoint="0.87"/>
+      <stop offset="0.5" stop-color="#ff5bc4"/>
+      <stop offset="0.6087" stop-color="#ff5b9f" data-vc-midpoint="0.87"/>
+      <stop offset="0.625" stop-color="#ff5b7a"/>
+      <stop offset="0.7337" stop-color="#ff7364" data-vc-midpoint="0.87"/>
+      <stop offset="0.75" stop-color="#ff8a4d"/>
+      <stop offset="0.8587" stop-color="#ffa64d" data-vc-midpoint="0.87"/>
+      <stop offset="0.875" stop-color="#ffc24d"/>
+      <stop offset="0.9837" stop-color="#bcc19a" data-vc-midpoint="0.87"/>
+      <stop offset="1" stop-color="#7abfe8"/>
+      <stop offset="1" stop-color="#7abfe8"/>
+      <stop offset="1" stop-color="#79bee7"/>
+      <stop offset="1" stop-color="#a8d9f2"/>
+      <stop offset="1" stop-color="#d9f4fd"/>
+    </linearGradient>
+    <style>
+      .logo-stroke {
+        stroke-dasharray: 100;
+        stroke-dashoffset: 0;
+        animation: logo-draw 800ms ease-out both;
+      }
+      @keyframes logo-draw {
+        from { stroke-dashoffset: 100; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .logo-stroke {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+  <title>SWE-Template</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path class="logo-stroke" pathLength="100" d="M3.675 1.125 L3.1 1.125 C2.55 1.125 2.1 1.575 2.1 2.125 L2.1 9.875 C2.1 10.425 2.55 10.875 3.1 10.875 L3.675 10.875 M3.675 1.125 L3.675 10.875 L8.9 10.875 C9.45 10.875 9.9 10.425 9.9 9.875 L9.9 2.125 C9.9 1.575 9.45 1.125 8.9 1.125 Z" fill="none" stroke="url(#linear-gradient-1)" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

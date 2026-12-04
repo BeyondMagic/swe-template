@@ -7,59 +7,63 @@ icon: lucide/palette
 # 009: Visual Identity and UI Design System
 
 - **Type:** <span class="label type design">Design</span>
-- **Status:** <span class="label status planned">Planned</span>
-- **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
-- **Author(s) / Deciders:** <span class="md-typeset-planned">Designers, frontend engineers, and project maintainers</span>
+- **Status:** <span class="label status proposed">Proposed</span>
+- **Date:** 2026-12-03
+- **Author(s) / Deciders:** João V. Farias
 - **Question:** What visual identity, logo variations, typography, color palette, and UI tokens represent the project across web, documentation, and user interfaces?
 
 ## Context
 
-<span class="md-typeset-planned">Visual identity establishes immediate project recognition and aesthetic coherence across repository assets, documentation sites, web applications, and desktop/CLI interfaces. When an interface is perceived as intuitive, its visual affordances, iconography, and color semantics align with users' transferred domain knowledge from prior physical and digital experiences, minimizing the cognitive effort required to navigate the system. Defining concrete asset requirements, typography standards, and color tokens early establishes this visual hierarchy and prevents fragmentation.</span>
+Visual identity establishes project recognition and visual consistency across repository assets, documentation sites, and client interfaces. When an interface feels intuitive, its visual hierarchy, iconography, and color semantics match users' transferred domain knowledge, reducing the effort required to scan specifications and technical tables.
+
+This decision defines the "Drawing Sheet" baseline: the documentation presents each page as a technical specification sheet from a drafting table, where neutral ink carries prose and the eight-hue rainbow acts strictly as an accent ink for structural linework and marks.
 
 ## Requirements and Restrictions
 
 ### Logo and Branding Assets
 
-- <span class="md-typeset-planned">**Icon Mark:** Standalone geometric or illustrative symbol suitable for small icons (16x16, 32x32) and application avatars.</span>
-- <span class="md-typeset-planned">**Wordmark / Logotype:** Typographic representation of the project name with defined casing, letter-spacing, and font weight.</span>
-- <span class="md-typeset-planned">**Full Lockup:** Horizontal combination of the icon mark and wordmark for navigation bars and documentation headers.</span>
-- <span class="md-typeset-planned">**Favicon:** SVG and multi-resolution ICO assets for browser tabs and mobile shortcuts.</span>
-- <span class="md-typeset-planned">**Theme Variations:** Explicit light-mode, dark-mode, and monochrome/inverted asset variants ensuring high contrast across backgrounds.</span>
+- **Icon Mark:** Original vector artwork in `documentation/content/assets/logo.svg` using a continuous stroked book outline with an eight-stop linear gradient (`#4DB8FF` to `#FFC24D`) and an 800ms draw-in stroke animation (disabled when `prefers-reduced-motion: reduce` is active).
+- **Wordmark / Header Lockup:** Uppercase tracked `Archivo` (`--font-display`) paired beside the 24px icon mark in the top navigation bar.
+- **Favicon:** Browser tabs reference `assets/logo.svg` directly.
+- **Theme Variations:** Light-only (`#FFFFFF` paper). No dark slate palette is shipped in the baseline; consumer projects requiring dark mode MUST define an inverted token set in `identity.css`.
 
 ### Color System and Accessibility
 
-- <span class="md-typeset-planned">**Primary Color:** Main brand identity color used for key interactive elements, primary buttons, and documentation accents.</span>
-- <span class="md-typeset-planned">**Secondary / Accent Color:** Supporting color for focus rings, highlights, and secondary badges.</span>
-- <span class="md-typeset-planned">**Semantic Status Colors:** Standardized colors for success (green), warning (amber), error (red), and informational (blue) feedback.</span>
-- <span class="md-typeset-planned">**Contrast Threshold:** Text and interactive components MUST satisfy WCAG 2.1 AA contrast ratios (minimum 4.5:1 for normal text).</span>
+- **Paper and Ink Neutrals:** `#FFFFFF` (`--paper`), `#FAFBFC` (`--paper-alt`), `#0F172A` (`--ink`), `#334155` (`--ink-2`), `#64748B` (`--ink-3`), `#E4E8EF` (`--rule`), and `#F1F4F9` (`--grid`). Neutrals account for roughly 90% of each viewport.
+- **Spectrum Usage Law:** Spectrum hues (`--c1` through `--c8`, with `--accent` `#A55BFF`) MUST appear only as fill or linework (the logo, the first section divider on a sheet, the `SHEET` cell underline in the Title Block, and interactive border accents). Spectrum colors MUST NOT be applied to body text.
+- **Links and Contrast:** Body text (`--ink-2` at 10.35:1), muted metadata (`--ink-3` at 4.76:1), and underlined links (`--link` `#2A4AC9` at 7.19:1) satisfy WCAG 2.1 AA contrast ratios on `#FFFFFF` and `#FAFBFC`.
 
 ### Typography Hierarchy
 
-- <span class="md-typeset-planned">**Body Font:** Highly legible sans-serif typeface (e.g., Inter, system font stack) for prose, documentation, and interface copy.</span>
-- <span class="md-typeset-planned">**Heading Font:** Complementary typeface for section headers and titles.</span>
-- <span class="md-typeset-planned">**Monospace Font:** Clean monospace typeface (e.g., JetBrains Mono, Fira Code, system monospace) for code blocks, terminal output, and technical identifiers.</span>
+- **Display and Headings:** `Archivo` (weights 600 and 700) in uppercase with minimum `+0.03em` letter tracking. Any H1 to H3 heading exceeding 5 words or 40 characters MUST fall back to sentence case (enforced at runtime via `sheet.js`).
+- **Body and UI Labels:** `Instrument Sans` (weights 400, 500, and 600; fallback `Inter`) at `16.5px / 1.65` for prose and `11.5px / 1.2` uppercase (`+0.12em` tracking) for metadata labels and table headers.
+- **Code and Numerals:** System monospace (`--font-code`) at `14px / 1.5` for inline code and fenced code blocks. Numerical tables, sheet counters, and identifiers use tabular numerals.
 
 ### UI Components and Tokens
 
-- <span class="md-typeset-planned">**Styling Architecture:** Implementation approach for design tokens (e.g., CSS custom properties, utility-first CSS framework, or shared design token package).</span>
+- **Ownership Split:** Project-owned identity tokens and fonts live in `documentation/content/stylesheet/identity.css` (plus `assets/logo.svg` and `assets/favicon.svg`), which template updates never overwrite. Template-managed layout and component rules live in `typography.css`, `labels.css`, `tables.css`, `sheet.css`, `javascript/sheet.js`, and `overrides/partials/footer.html`.
+- **Implemented Vocabulary:** Desktop-only 24px-inset sheet frame with 12px corner registration ticks, pinned five-cell Title Block footer (`TITLE`, `SHEET`, `REV`, `DATE`, `SCALE`), `§NN` dimension-line section dividers, faint 24px paper grid, 45-degree diagonal hatching (`.hatch` and `span.md-typeset-planned`), hairline horizontal-only tables, and rectangular `2px`-radius status/type pills.
+- **Available Vocabulary (Deferred):** Leader-line callouts (45-degree annotated lines), a spectrum hero arc, and standalone custom button, input, and card primitives beyond Zensical's built-in controls are omitted until a concrete page requires them.
 
 ## Alternatives
 
-- <span class="md-typeset-planned">**Unbranded System Defaults:** Relying on standard browser or OS defaults minimizes asset creation effort but leaves the project without recognizable visual identity.</span>
-- <span class="md-typeset-planned">**Off-the-Shelf Template Theme:** Adopting an unmodified third-party theme enables rapid launch but limits differentiation.</span>
-- <span class="md-typeset-planned">**Custom Bespoke Design System:** Authoring a comprehensive custom component library maximizes brand cohesion but introduces ongoing maintenance overhead.</span>
+- **Unbranded System Defaults:** Relying on default Material/Zensical styling minimizes CSS maintenance but lacks visual distinction and leaves template placeholders unstyled.
+- **Literal Monospace Blueprint Theme:** Using dark blue backgrounds and monospace body copy creates heavy visual fatigue during long technical specification reading.
+- **Inline Static Footer Without Title Block:** Keeping Zensical's standard footer omits sheet numbering, revision visibility, and build date traceability across printed and exported pages.
 
 ## Decision
 
-<span class="md-typeset-planned">Document the selected visual identity decisions: specify logo repository paths, hex color codes, typography families, and styling framework.</span>
+Adopt the Drawing Sheet visual identity as the default template design system, splitting project-owned tokens (`identity.css`, `logo.svg`) from template-managed layout stylesheets (`typography.css`, `labels.css`, `tables.css`, `sheet.css`), runtime helpers (`sheet.js`), and the Title Block footer override (`overrides/partials/footer.html`).
 
 ## Consequences
 
 ### Positives
 
-- <span class="md-typeset-planned">Consistent visual appearance across documentation, repository assets, and client interfaces.</span>
-- <span class="md-typeset-planned">Clear asset requirements streamline onboarding for external contributors and visual designers.</span>
+- Clear visual hierarchy distinguishes finalized decisions from hatched planned placeholders at a glance.
+- Separating `identity.css` from managed stylesheets lets downstream projects change brand colors, fonts, or logos without losing upstream layout or table upgrades during template updates.
+- Automated revision checks in CI prevent drift between `.template.json` and the footer Title Block.
 
 ### Negatives
 
-- <span class="md-typeset-planned">Requires ongoing maintenance when updating assets across dark/light mode variants and marketing materials.</span>
+- Relying on Google Fonts (`Archivo`, `Instrument Sans`) via `@import` falls back to system fonts in strictly offline environments unless self-hosted in `assets/`.
+- Custom Jinja overrides (`overrides/partials/footer.html`) must be tested against future Zensical upgrades if template variable names change.

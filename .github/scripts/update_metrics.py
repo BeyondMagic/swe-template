@@ -145,7 +145,7 @@ def calculate_upper_bound(values, min_bound=10):
     return ((max_val // 200) + 1) * 200
 
 
-MERMAID_INIT = '%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#e91e63, #2563eb"}}}}%%\n'
+MERMAID_INIT = '%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#A55BFF, #64748B"}}}}%%\n'
 
 
 def render_timeline_chart(title: str, y_label: str, weeks: list, series_by_author: dict) -> str:

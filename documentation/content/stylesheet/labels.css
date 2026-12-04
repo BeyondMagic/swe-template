@@ -1,9 +1,21 @@
+/*
+ * Drawing Sheet status and type pills.
+ * Managed by the template; reads identity tokens from identity.css.
+ */
+
 .label {
 	display: inline-block;
+	vertical-align: middle;
+	font-family: var(--font-body);
+	font-size: var(--t-label);
+	line-height: 1.2;
 	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
 	white-space: nowrap;
-	border-radius: 1rem;
-	padding: 0.1rem 0.5rem;
+	border-radius: var(--radius);
+	padding: 6px 10px;
+	margin: 2px 2px 2px 0;
 
 	&.status {
 		&.planned {

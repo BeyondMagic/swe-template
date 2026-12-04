@@ -138,6 +138,16 @@ The foundational conceptual model and grammar (such as point-and-click, modal ed
 
 An interaction design pattern sequencing information and actions from simple defaults to advanced controls to reduce initial cognitive load.
 
+### Tabular Numerals
+<!-- zensical-glossary-aliases: tabular numerals, tabular-nums, tabular figures -->
+
+Fixed-width digits (`font-variant-numeric: tabular-nums`) that keep numerical columns, dates, and identifiers vertically aligned in tables and metadata blocks.
+
+### Title Block
+<!-- zensical-glossary-aliases: title block, title-block -->
+
+An engineering drawing footer block dividing sheet metadata (`TITLE`, `SHEET`, `REV`, `DATE`, `SCALE`) into hairline-bordered cells.
+
 ## Testing and Quality Assurance
 
 ### Test Pyramid

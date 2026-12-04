@@ -12,12 +12,15 @@ repo_name = "BeyondMagic/swe-template"
 edit_uri = "edit/main/documentation/content/"
 
 extra_css = [
-  "stylesheet/typography.css",
   "stylesheet/identity.css",
+  "stylesheet/typography.css",
   "stylesheet/labels.css",
   "stylesheet/tables.css",
+  "stylesheet/sheet.css",
 ]
-extra_javascript = []
+extra_javascript = [
+  "javascript/sheet.js",
+]
 
 nav = [
   { "General" = [
@@ -49,10 +52,13 @@ nav = [
 
 [project.extra]
 generator = false
+revision = "0.1.0"
 
 [project.theme]
-# logo = "assets/logo.svg"
-# favicon = "assets/logo.svg"
+custom_dir = "overrides"
+font = false
+logo = "assets/logo.svg"
+favicon = "assets/logo.svg"
 language = "en"
 features = [
   "announce.dismiss",
@@ -74,24 +80,9 @@ features = [
   "search.highlight",
 ]
 
-# [[project.theme.palette]]
-# media = "(prefers-color-scheme)"
-# toggle.icon = "lucide/sun-moon"
-# toggle.name = "Follow system preference"
-
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-# toggle.icon = "lucide/sun"
-# toggle.name = "Switch to dark mode"
-primary = "#a3c334"
-accent = "#ebe712"
-
-# [[project.theme.palette]]
-# media = "(prefers-color-scheme: dark)"
-# scheme = "slate"
-# toggle.icon = "lucide/moon"
-# toggle.name = "Switch to light mode"
 
 [project.markdown_extensions]
 abbr = {}

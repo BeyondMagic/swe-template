@@ -27,6 +27,15 @@ jobs:
         run: python3 .github/scripts/update_metrics.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Inject build date for title block
+        run: |
+          python3 - <<'EOF'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          p = Path("documentation/zensical.toml")
+          today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          p.write_text(p.read_text().replace("[project.extra]\n", f'[project.extra]\nbuild_date = "{today}"\n', 1))
+          EOF
       - name: Build documentation
         working-directory: documentation
         run: zensical build --clean

@@ -1,3 +1,8 @@
+/*
+ * Drawing Sheet hairline tables.
+ * Managed by the template; reads identity tokens from identity.css.
+ */
+
 .md-typeset__table {
 	display: inline-block;
 	min-width: 100%;
@@ -8,9 +13,58 @@
 	display: table;
 	width: 100%;
 	table-layout: auto;
+	border-collapse: collapse;
+	border: none;
+	border-radius: 0;
+	background-color: var(--paper);
+	font-variant-numeric: tabular-nums;
 }
 
-.md-typeset table:not([class]) th {
+.md-typeset table:not([class]) thead th {
 	min-width: auto;
-	white-space: nowrap;
+	font-family: var(--font-body);
+	font-size: var(--t-label);
+	line-height: 1.2;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	color: var(--ink-3);
+	padding: 10px 12px;
+	border-top: none;
+	border-left: none;
+	border-right: none;
+	border-bottom: var(--hairline) solid var(--ink);
+	vertical-align: bottom;
+}
+
+.md-typeset table:not([class]) tbody td {
+	font-size: var(--t-small);
+	line-height: 1.55;
+	letter-spacing: 0;
+	font-variant-numeric: tabular-nums;
+	color: var(--ink-2);
+	padding: 10px 12px;
+	border-top: var(--hairline) solid var(--rule);
+	border-left: none;
+	border-right: none;
+	border-bottom: none;
+	vertical-align: middle;
+}
+
+.md-typeset table:not([class]) tbody tr:last-child td {
+	border-bottom: var(--hairline) solid var(--rule);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+	background-color: var(--paper-alt);
+	box-shadow: none;
+}
+
+/* Right-align numeric cells explicitly marked via markdown align (`--:`) or class. */
+.md-typeset table:not([class]) th[style*="text-align: right"],
+.md-typeset table:not([class]) td[style*="text-align: right"],
+.md-typeset table:not([class]) th.num,
+.md-typeset table:not([class]) td.num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
 }

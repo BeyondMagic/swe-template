@@ -1,12 +1,49 @@
+/*
+ * Project identity: "Drawing Sheet".
+ *
+ * Seeded by the template, then owned by the project. Template updates never
+ * overwrite this file. The managed stylesheets (typography, labels, tables,
+ * sheet) read these tokens by name, so keep the names and change the values.
+ *
+ * The rainbow is the ink and the neutrals are the paper. Spectrum colors are
+ * fill and line only, never body text. Contrast on white: ink-3 4.76:1,
+ * link 7.19:1, accent 3.79:1 (borders and ticks only, never text).
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap");
+
 :root {
-	--md-primary-fg-color: #90a836;
-	/* Your primary color hex */
-	--md-primary-fg-color--light: #90a836;
-	/* Lighter variant (optional) */
-	--md-primary-fg-color--dark: #A3C334;
-	/* Darker variant (optional) */
-	--md-accent-fg-color: #a3c334;
-	/* Your accent color hex */
-	--md-accent-fg-color--transparent: #a3c3341a;
-	/* Transparent accent for active tabs/hover */
+	/* Typefaces. Zensical's own font loading is disabled in zensical.toml. */
+	--font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+	--font-body: "Instrument Sans", "Inter", system-ui, sans-serif;
+	--font-code: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+	--md-text-font: var(--font-body);
+	--md-code-font: var(--font-code);
+
+	/* Paper and ink. */
+	--paper: #FFFFFF;
+	--paper-alt: #FAFBFC;
+	--ink: #0F172A;
+	--ink-2: #334155;
+	--ink-3: #64748B;
+	--rule: #E4E8EF;
+	--grid: #F1F4F9;
+	--hatch: rgba(15, 23, 42, 0.06);
+
+	/* Spectrum. */
+	--c1: #4DB8FF;
+	--c2: #6B8BFF;
+	--c3: #A55BFF;
+	--c4: #E85BFF;
+	--c5: #FF5BC4;
+	--c6: #FF5B7A;
+	--c7: #FF8A4D;
+	--c8: #FFC24D;
+
+	/* Roles. */
+	--accent: #A55BFF;
+	--link: #2A4AC9;
+
+	--radius: 2px;
+	--hairline: 1px;
 }

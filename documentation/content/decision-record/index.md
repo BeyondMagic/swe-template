@@ -21,7 +21,7 @@ Technical, architectural, product, and design decisions, along with the reasonin
 | 006 | -          | [Requirements](./006-requirements.md)              | <span class="label type product">Product</span>               | <span class="label status planned">Planned</span>   |
 | 007 | -          | [Architecture](./007-architecture.md)              | <span class="label type architecture">Architecture</span>     | <span class="label status planned">Planned</span>   |
 | 008 | 2026-10-18 | [AI Usage Policy](./008-ai-usage.md)               | <span class="label type social">Social</span>                 | <span class="label status proposed">Proposed</span> |
-| 009 | -          | [Visual Identity and UI](./009-visual-identity.md) | <span class="label type design">Design</span>                 | <span class="label status planned">Planned</span>   |
+| 009 | 2026-12-03 | [Visual Identity and UI](./009-visual-identity.md) | <span class="label type design">Design</span>                 | <span class="label status proposed">Proposed</span> |
 | 010 | -          | [UX Paradigm and Flows](./010-ux-paradigm.md)      | <span class="label type design">Design</span>                 | <span class="label status planned">Planned</span>   |
 | 011 | -          | [Testing Strategy](./011-testing-strategy.md)      | <span class="label type operational">Operational</span>       | <span class="label status planned">Planned</span>   |
 | 012 | -          | [CI/CD and Tooling](./012-ci-cd-and-tooling.md)    | <span class="label type operational">Operational</span>       | <span class="label status planned">Planned</span>   |
