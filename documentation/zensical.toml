@@ -58,7 +58,7 @@ revision = "0.1.0"
 custom_dir = "overrides"
 font = false
 logo = "assets/logo.svg"
-favicon = "assets/logo.svg"
+favicon = "assets/favicon.svg"
 language = "en"
 features = [
   "announce.dismiss",

@@ -22,9 +22,9 @@ This decision defines the "Drawing Sheet" baseline: the documentation presents e
 
 ### Logo and Branding Assets
 
-- **Icon Mark:** Original vector artwork in `documentation/content/assets/logo.svg` using a continuous stroked book outline with an eight-stop linear gradient (`#4DB8FF` to `#FFC24D`) and an 800ms draw-in stroke animation (disabled when `prefers-reduced-motion: reduce` is active).
+- **Icon Mark:** Original Drafting Prism vector artwork in `documentation/content/assets/logo.svg` (authored in `documentation/content/assets/SWE-Template.vectorcraft`), depicting a `#0F172A` drafting set-square refracting a single incoming ray into four spectrum rays spanning `#4DB8FF` to `#FFC24D`, with an 800ms sequential draw-in animation (disabled when `prefers-reduced-motion: reduce` is active).
 - **Wordmark / Header Lockup:** Uppercase tracked `Archivo` (`--font-display`) paired beside the 24px icon mark in the top navigation bar.
-- **Favicon:** Browser tabs reference `assets/logo.svg` directly.
+- **Favicon:** Dedicated `documentation/content/assets/favicon.svg` framing the Drafting Prism on a `#FFFFFF` paper card with a `2px`-equivalent rounded corner and `#E4E8EF` hairline border for contrast across light and dark browser tab bars.
 - **Theme Variations:** Light-only (`#FFFFFF` paper). No dark slate palette is shipped in the baseline; consumer projects requiring dark mode MUST define an inverted token set in `identity.css`.
 
 ### Color System and Accessibility

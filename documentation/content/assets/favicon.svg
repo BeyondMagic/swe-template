@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="553.6" y1="469.2" x2="844" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4db8ff"/>
+      <stop offset="1" stop-color="#6b8bff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="580" y1="514.8" x2="844" y2="506" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a55bff"/>
+      <stop offset="1" stop-color="#e85bff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="606.4" y1="560.4" x2="844" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff5bc4"/>
+      <stop offset="1" stop-color="#ff5b7a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="632.8" y1="606" x2="844" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8a4d"/>
+      <stop offset="1" stop-color="#ffc24d"/>
+    </linearGradient>
+  </defs>
+  <title>SWE-Template Favicon</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path id="favicon-paper" d="M114 30 L886 30 C932.392 30 970 67.608 970 114 L970 886 C970 932.392 932.392 970 886 970 L114 970 C67.608 970 30 932.392 30 886 L30 114 C30 67.608 67.608 30 114 30 Z" fill="#ffffff" stroke="#e4e8ef" stroke-width="28" stroke-miterlimit="10"/>
+    <polygon id="refraction-wedge" points="318.4,510.8 545.6,454.8 641.6,621.2" fill="#64748b" opacity="0.16"/>
+    <line id="ray-incoming" x1="156" y1="558" x2="318.4" y2="510.8" fill="none" stroke="#0f172a" stroke-width="35" stroke-miterlimit="10"/>
+    <line id="ray-spectrum-1" x1="553.6" y1="469.2" x2="844" y2="402" fill="none" stroke="url(#linear-gradient-1)" stroke-width="32" stroke-miterlimit="10"/>
+    <line id="ray-spectrum-2" x1="580" y1="514.8" x2="844" y2="506" fill="none" stroke="url(#linear-gradient-2)" stroke-width="32" stroke-miterlimit="10"/>
+    <line id="ray-spectrum-3" x1="606.4" y1="560.4" x2="844" y2="610" fill="none" stroke="url(#linear-gradient-3)" stroke-width="32" stroke-miterlimit="10"/>
+    <line id="ray-spectrum-4" x1="632.8" y1="606" x2="844" y2="714" fill="none" stroke="url(#linear-gradient-4)" stroke-width="32" stroke-miterlimit="10"/>
+    <polygon id="prism-aperture" points="448,446.8 548.8,622 347.2,622" fill="none" stroke="#0f172a" stroke-width="27" stroke-miterlimit="10"/>
+    <polygon id="prism-outer" points="448,286 688,702 208,702" fill="none" stroke="#0f172a" stroke-width="38" stroke-miterlimit="10"/>
+  </g>
+</svg>
