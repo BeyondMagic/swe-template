@@ -6,8 +6,8 @@ icon: lucide/palette
 
 # 009: Visual Identity and UI Design System
 
-- **Type:** Design
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type design">Design</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Designers, frontend engineers, and project maintainers</span>
 - **Question:** What visual identity, logo variations, typography, color palette, and UI tokens represent the project across web, documentation, and user interfaces?

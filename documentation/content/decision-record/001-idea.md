@@ -6,8 +6,8 @@ icon: lucide/lightbulb
 
 # 001: Project Idea and Scope
 
-- **Type:** Product
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type product">Product</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Project authors and maintainers</span>
 - **Question:** What problem does this project solve, for whom, and what is explicitly in or out of scope?

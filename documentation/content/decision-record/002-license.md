@@ -6,8 +6,8 @@ icon: lucide/scale
 
 # 002: License Selection
 
-- **Type:** Strategy
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type strategy">Strategy</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Repository owners and legal/project stakeholders</span>
 - **Question:** Under what license terms will this project's source code, documentation, and assets be distributed?

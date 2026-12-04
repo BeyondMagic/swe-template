@@ -6,8 +6,8 @@ icon: lucide/flask-conical
 
 # 011: Testing Strategy
 
-- **Type:** Operational
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type operational">Operational</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Test engineers, software architects, and core contributors</span>
 - **Question:** How are automated and manual tests organized across unit, integration, and end-to-end boundaries, and what coverage standards govern quality verification?

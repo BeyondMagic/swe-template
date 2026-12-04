@@ -6,8 +6,8 @@ icon: lucide/pen-tool
 
 # 003: Writing Style
 
-- **Type:** Social
-- **Status:** Proposed
+- **Type:** <span class="label type social">Social</span>
+- **Status:** <span class="label status proposed">Proposed</span>
 - **Date:** 2026-10-18
 - **Author(s) / Deciders:** João V. Farias
 - **Question:** Who are we writing this documentation for, and what writing rules govern all project texts?

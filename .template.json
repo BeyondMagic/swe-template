@@ -17,6 +17,7 @@
     "documentation/zensical.toml",
     "documentation/snippets/",
     "documentation/content/stylesheet/typography.css",
+    "documentation/content/stylesheet/labels.css",
     "documentation/content/decision-record/000-template.md",
     "documentation/content/feature-record/000-template.md",
     "tests/",

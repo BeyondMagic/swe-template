@@ -6,8 +6,8 @@ icon: lucide/list-checks
 
 # 006: Requirements
 
-- **Type:** Product
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type product">Product</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Project authors and requirements analysts</span>
 - **Question:** What functional and non-functional requirements MUST the system satisfy, and how are they traced to features?

@@ -6,8 +6,8 @@ icon: lucide/tag
 
 # 004: Project Name
 
-- **Type:** Product
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type product">Product</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Project authors and maintainers</span>
 - **Question:** What name and identifier will represent the project across repositories, package registries, and documentation?

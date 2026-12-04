@@ -6,8 +6,8 @@ icon: lucide/git-merge
 
 # 012: CI/CD and Tooling
 
-- **Type:** Operational
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type operational">Operational</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">DevOps engineers, maintainers, and build infrastructure leads</span>
 - **Question:** What static analysis, formatting rules, continuous integration quality gates, and automated delivery pipelines enforce project standards?

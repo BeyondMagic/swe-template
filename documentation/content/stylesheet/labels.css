@@ -1,0 +1,76 @@
+.label {
+	display: inline-block;
+	font-weight: 600;
+	white-space: nowrap;
+	border-radius: 1rem;
+	padding: 0.1rem 0.5rem;
+
+	&.status {
+		&.planned {
+			background: #E2E8F0;
+			color: #1E293B;
+		}
+
+		&.proposed {
+			background: #F2F2F2;
+			color: #212121;
+		}
+
+		&.accepted {
+			background: #BBF7D0;
+			color: #14532D;
+		}
+
+		&.developed {
+			background: #BFDBFE;
+			color: #1E3A8A;
+		}
+
+		&.rejected {
+			background: #FECACA;
+			color: #7F1D1D;
+		}
+
+		&.deprecated {
+			background: #DDD6FE;
+			color: #4C1D95;
+		}
+	}
+
+	&.type {
+		&.architecture {
+			background: #CFFAFE;
+			color: #164E63;
+		}
+
+		&.social {
+			background: #FCE7F3;
+			color: #831843;
+		}
+
+		&.design {
+			background: #FAE8FF;
+			color: #701A75;
+		}
+
+		&.product {
+			background: #CCFBF1;
+			color: #134E4A;
+		}
+
+		&.security {
+			background: #FFE4E6;
+			color: #881337;
+		}
+
+		&.operational {
+			background: #FFEDD5;
+			color: #7C2D12;
+		}
+
+		&.strategy {
+			background: #E0E7FF;
+			color: #312E81;
+		}
+	}
+}

@@ -12,8 +12,9 @@ repo_name = "BeyondMagic/swe-template"
 edit_uri = "edit/main/documentation/content/"
 
 extra_css = [
-	"stylesheet/typography.css",
+  "stylesheet/typography.css",
   "stylesheet/identity.css",
+  "stylesheet/labels.css",
 ]
 extra_javascript = []
 

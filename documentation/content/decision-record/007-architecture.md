@@ -6,8 +6,8 @@ icon: lucide/network
 
 # 007: Architecture
 
-- **Type:** Architecture
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type architecture">Architecture</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">System architects and lead developers</span>
 - **Question:** How is the system decomposed into components, data flows, and directory structures, and which diagrams document its design?

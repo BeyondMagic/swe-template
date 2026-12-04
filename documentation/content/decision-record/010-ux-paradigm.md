@@ -6,8 +6,8 @@ icon: lucide/workflow
 
 # 010: UX Paradigm and Interaction Flows
 
-- **Type:** Design
-- **Status:** <span class="md-typeset-planned">Planned</span>
+- **Type:** <span class="label type design">Design</span>
+- **Status:** <span class="label status planned">Planned</span>
 - **Date:** <span class="md-typeset-planned">YYYY-MM-DD</span>
 - **Author(s) / Deciders:** <span class="md-typeset-planned">Product designers, frontend engineers, and user researchers</span>
 - **Question:** What interaction paradigm (intuitive and familiar versus innovative and performance-driven) governs user workflows and interface ergonomics?
