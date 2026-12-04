@@ -1,0 +1,16 @@
+.md-typeset__table {
+	display: inline-block;
+	min-width: 100%;
+	box-sizing: border-box;
+}
+
+.md-typeset table:not([class]) {
+	display: table;
+	width: 100%;
+	table-layout: auto;
+}
+
+.md-typeset table:not([class]) th {
+	min-width: auto;
+	white-space: nowrap;
+}

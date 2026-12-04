@@ -15,6 +15,7 @@ extra_css = [
   "stylesheet/typography.css",
   "stylesheet/identity.css",
   "stylesheet/labels.css",
+  "stylesheet/tables.css",
 ]
 extra_javascript = []
 
